@@ -1,0 +1,10 @@
+Использован текстовый редактор: nano
+
+Применённые команды:
+1. nano src/door_management_files/door_configuration/door_1.conf
+2. Удалены лишние строки в конце файла, оставлено только:
+   DOOR 1 CONFIGURATION
+
+   STATUS: CLOSED
+3. Сохранено с помощью Ctrl+O, подтверждено Enter
+4. Выход с помощью Ctrl+X
