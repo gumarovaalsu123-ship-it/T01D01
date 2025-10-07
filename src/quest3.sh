@@ -11,7 +11,9 @@ find door_management_files -maxdepth 1 -name "*.log" -exec mv {} door_management
 mv door_management_files/door_map_1.1 door_management_files/door_map/
 
 for i in {22..30}; do
-  echo "config for door $i" > door_management_files/door_configuration/door_$i.conf
+  echo "DOOR $i CONFIGURATION
+
+STATUS: CLOSED" > door_management_files/door_configuration/door_$i.conf
 done
 rm door_4.log door_5.log door_6.log door_7.log door_8.log door_9.log door_10.log door_11.log door_12.log door_13.log door_14.log door_15.log door_16.log
 for i in {17..20}; do
@@ -19,3 +21,5 @@ for i in {17..20}; do
 
 STATUS: CLOSED" > "door_management_files/door_configuration/door_$i.conf"
 done
+
+
